@@ -1,34 +1,230 @@
-# 🏆 Today's Top 20 Internship Recommendations (2026-12-16)
+# 🎯 Today's Top 20 Application Queue (2026-12-17)
 
-Curated for **B.Tech CSE 2028 (NMAMIT)** targeting **AI/ML & SWE Internships**.
-Ranked by **AI/ML role alignment + tier-1 employer signal + international eligibility + geographic fit**.
-
-> ⚠️ **Screening Disclaimer:** International work authorization and visa eligibility classifications are automated heuristic indicators for discovery and triage purposes only, not legal or immigration advice.
+> **Candidate:** NMAMIT B.Tech CSE (Batch of 2028) | **Target:** AI/ML, Software, Data & Cloud Internships
+> **Today's recommended minimum:** Apply to the **5 Priority jobs** (Ranks 1–5) below. The remaining 15 are optional next/backup opportunities.
+> *Screening Disclaimer: International work authorization and visa eligibility classifications are automated heuristic indicators for discovery and triage purposes only, not legal or immigration advice.*
 
 [← Back to README](README.md) | [Application Tracker](APPLICATIONS.md)
 
-| # | Company | Role | Location | Focus | Eligibility | Apply | Log Application |
-|---|---|---|---|---|---|---|---|
-| 1 | **NVIDIA** | Software Engineer Intern, AI Inference Systems | Remote, Canada 🌐 Remote | 💻 SWE | 🟢 Likely | [Apply →](https://go.vansh.nyc/1PF) | `npm run track -- add "NVIDIA" "Software Engineer Intern, AI Inference Systems"` |
-| 2 | **Jane Street** | Machine Learning Researcher Intern | New York, NY 🌍 Global | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://go.vansh.nyc/40) | `npm run track -- add "Jane Street" "Machine Learning Researcher Intern"` |
-| 3 | **Microsoft** | Software Engineer Intern, AI/ML & LLM | Redmond, WA 🌍 Global | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://go.vansh.nyc/5K) | `npm run track -- add "Microsoft" "Software Engineer Intern, AI/ML & LLM"` |
-| 4 | **Career Solutions** | Machine Learning | Chennai 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/part-time-machine-learning-internship-in-chennai-at-career-solutions1797306051) | `npm run track -- add "Career Solutions" "Machine Learning"` |
-| 5 | **NEON UNIVERSE PRIVATE LIMITED** | Artificial Intelligence (AI) | Jaipur 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-jaipur-at-neon-universe-private-limited1797233856) | `npm run track -- add "NEON UNIVERSE PRIVATE LIMITED" "Artificial Intelligence (AI)"` |
-| 6 | **Trading Fox Private Limited** | Prompt Engineering | Jaipur 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/prompt-engineering-internship-in-jaipur-at-trading-fox-private-limited1796623100) | `npm run track -- add "Trading Fox Private Limited" "Prompt Engineering"` |
-| 7 | **Falcon Square** | Artificial Intelligence (AI) | Coimbatore 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-coimbatore-at-falcon-square1796444742) | `npm run track -- add "Falcon Square" "Artificial Intelligence (AI)"` |
-| 8 | **Altus Corporation** | Artificial Intelligence (AI) | Mumbai 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-mumbai-at-altus-corporation1797416831) | `npm run track -- add "Altus Corporation" "Artificial Intelligence (AI)"` |
-| 9 | **Warewe Consultancy Private Limited** | Junior Machine Learning Specialist | Gurgaon 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/junior-machine-learning-specialist-internship-in-gurgaon-at-warewe-consultancy-private-limited1797337903) | `npm run track -- add "Warewe Consultancy Private Limited" "Junior Machine Learning Specialist"` |
-| 10 | **Maxgen Technologies Private Limited** | Data Scientist | Pune 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/data-scientist-internship-in-pune-at-maxgen-technologies-private-limited1797308679) | `npm run track -- add "Maxgen Technologies Private Limited" "Data Scientist"` |
-| 11 | **Sanver India Private Limited** | Artificial Intelligence (AI) | Mumbai 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-mumbai-at-sanver-india-private-limited1797069653) | `npm run track -- add "Sanver India Private Limited" "Artificial Intelligence (AI)"` |
-| 12 | **Primenumbers Technologies** | Data Engineering | Bangalore 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/data-engineering-internship-in-bangalore-at-primenumbers-technologies1797312666) | `npm run track -- add "Primenumbers Technologies" "Data Engineering"` |
-| 13 | **Pehlay Akshar Foundation** | IT Intern – AI/ML & Application Development | Mumbai (Work from home) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/it-intern-aiml-application-development-pehlay-akshar-foundation-1868200) | `npm run track -- add "Pehlay Akshar Foundation" "IT Intern – AI/ML & Application Development"` |
-| 14 | **Masters' Union School of Business** | AI Campus Ambassador Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/ai-campus-ambassador-internship-masters-union-school-of-business-1867326) | `npm run track -- add "Masters' Union School of Business" "AI Campus Ambassador Internship"` |
-| 15 | **Kukbit SL** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-kukbit-sl-1866131) | `npm run track -- add "Kukbit SL" "Machine Learning Internship"` |
-| 16 | **Vortizo AI** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856) | `npm run track -- add "Vortizo AI" "Machine Learning Internship"` |
-| 17 | **Sclaria** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-sclaria-1862387) | `npm run track -- add "Sclaria" "Machine Learning Internship"` |
-| 18 | **WoRisGo** | AI and Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/ai-and-machine-learning-intern-worisgo-1794927) | `npm run track -- add "WoRisGo" "AI and Machine Learning Internship"` |
-| 19 | **Zenotalent** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-zenotalent-1770195) | `npm run track -- add "Zenotalent" "Machine Learning Internship"` |
-| 20 | **Fortune Analytics** | Machine Learning Engineer Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1790094) | `npm run track -- add "Fortune Analytics" "Machine Learning Engineer Internship"` |
+## 📊 Queue Summary
+
+| Priority Tier | Rank Range | Count | Action Recommendation |
+|---|---|---|---|
+| 🔥 **PRIORITY** | #1 – #5 | 5 / 5 | **Apply First (Today's Minimum Target)** |
+| 🟢 **NEXT** | #6 – #15 | 8 / 10 | Apply After Priority |
+| 🟡 **BACKUP** | #16 – #20 | 0 / 5 | Additional Opportunities |
+| **Total Queued** | #1 – #13 | **13** | |
+
+### 📈 Role Category Distribution
+- **AI/ML:** 7
+- **Software/Backend:** 1
+- **Data/Data Analytics:** 0
+- **Cloud/DevOps/Automation:** 0
+- **Other technical:** 5
 
 ---
-*Rankings auto-update twice daily with every scheduled pipeline run.*
+
+## 🔥 PRIORITY — APPLY FIRST
+*Today's recommended minimum target (Ranks 1–5)*
+
+| # | Company | Role | Category | Match | Priority | Eligibility | Location | Source | Apply |
+|---|---|---|---|---|---|---|---|---|---|
+| **#1** | **Protoheim Pvt Ltd** | Machine Learning and AI Intern | AI/ML | 95% | **96** | 🟢 Eligible | Kochi, Kerala, India | [LINKEDIN] | [Apply Now →](https://in.linkedin.com/jobs/view/machine-learning-and-ai-intern-at-protoheim-pvt-ltd-4502305138) |
+| **#2** | **Xander Continental LLP** | Machine Learning Engineer | AI/ML | 95% | **92** | 🟢 Eligible | India | [LINKEDIN] | [Apply Now →](https://in.linkedin.com/jobs/view/machine-learning-engineer-at-xander-continental-llp-4502343101) |
+| **#3** | **Pledge India Foundation** | Machine Learning | AI/ML | 90% | **90** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-pledge-india-foundation1797492702) |
+| **#4** | **InAmigos Foundation** | AI & Machine Learning | AI/ML | 85% | **88** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-ai-machine-learning-internship-at-inamigos-foundation1797496084) |
+| **#5** | **Kidsneuron** | Machine Learning | AI/ML | 85% | **88** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-kidsneuron1797485417) |
+
+### #1 Machine Learning and AI Intern @ Protoheim Pvt Ltd
+- **Company:** Protoheim Pvt Ltd
+- **Role Category:** AI/ML
+- **Match Score:** 95%
+- **Application Priority:** 96
+- **Eligibility:** 🟢 Eligible
+- **Location:** Kochi, Kerala, India
+- **Source:** [LINKEDIN]
+- **Posted:** 1 hour ago
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://in.linkedin.com/jobs/view/machine-learning-and-ai-intern-at-protoheim-pvt-ltd-4502305138](https://in.linkedin.com/jobs/view/machine-learning-and-ai-intern-at-protoheim-pvt-ltd-4502305138)
+- **Log Command:** `npm run track -- add "Protoheim Pvt Ltd" "Machine Learning and AI Intern" "2026-12-17" "Applied" "Top-20 Queue #1" "https://in.linkedin.com/jobs/view/machine-learning-and-ai-intern-at-protoheim-pvt-ltd-4502305138"`
+
+### #2 Machine Learning Engineer @ Xander Continental LLP
+- **Company:** Xander Continental LLP
+- **Role Category:** AI/ML
+- **Match Score:** 95%
+- **Application Priority:** 92
+- **Eligibility:** 🟢 Eligible
+- **Location:** India
+- **Source:** [LINKEDIN]
+- **Posted:** 4 hours ago
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://in.linkedin.com/jobs/view/machine-learning-engineer-at-xander-continental-llp-4502343101](https://in.linkedin.com/jobs/view/machine-learning-engineer-at-xander-continental-llp-4502343101)
+- **Log Command:** `npm run track -- add "Xander Continental LLP" "Machine Learning Engineer" "2026-12-17" "Applied" "Top-20 Queue #2" "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-xander-continental-llp-4502343101"`
+
+### #3 Machine Learning @ Pledge India Foundation
+- **Company:** Pledge India Foundation
+- **Role Category:** AI/ML
+- **Match Score:** 90%
+- **Application Priority:** 90
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-pledge-india-foundation1797492702](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-pledge-india-foundation1797492702)
+- **Log Command:** `npm run track -- add "Pledge India Foundation" "Machine Learning" "2026-12-17" "Applied" "Top-20 Queue #3" "https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-pledge-india-foundation1797492702"`
+
+### #4 AI & Machine Learning @ InAmigos Foundation
+- **Company:** InAmigos Foundation
+- **Role Category:** AI/ML
+- **Match Score:** 85%
+- **Application Priority:** 88
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-ai-machine-learning-internship-at-inamigos-foundation1797496084](https://internshala.com/internship/detail/work-from-home-ai-machine-learning-internship-at-inamigos-foundation1797496084)
+- **Log Command:** `npm run track -- add "InAmigos Foundation" "AI & Machine Learning" "2026-12-17" "Applied" "Top-20 Queue #4" "https://internshala.com/internship/detail/work-from-home-ai-machine-learning-internship-at-inamigos-foundation1797496084"`
+
+### #5 Machine Learning @ Kidsneuron
+- **Company:** Kidsneuron
+- **Role Category:** AI/ML
+- **Match Score:** 85%
+- **Application Priority:** 88
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-kidsneuron1797485417](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-kidsneuron1797485417)
+- **Log Command:** `npm run track -- add "Kidsneuron" "Machine Learning" "2026-12-17" "Applied" "Top-20 Queue #5" "https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-kidsneuron1797485417"`
+
+## 🟢 NEXT — APPLY AFTER PRIORITY
+*High-quality opportunities to apply to after priority roles (Ranks 6–15)*
+
+| # | Company | Role | Category | Match | Priority | Eligibility | Location | Source | Apply |
+|---|---|---|---|---|---|---|---|---|---|
+| **#6** | **NayePankh Foundation** | Data Science | AI/ML | 85% | **87** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-part-time-data-science-internship-at-nayepankh-foundation1797497672) |
+| **#7** | **Hope Behind Tails Foundation** | Data Science | AI/ML | 85% | **87** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-data-science-internship-at-hope-behind-tails-foundation1797492377) |
+| **#8** | **InAmigos Foundation** | Artificial Intelligence (AI) | Other technical | 85% | **82** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-inamigos-foundation1797500671) |
+| **#9** | **Pledge India Foundation** | Artificial Intelligence (AI) | Other technical | 85% | **82** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-pledge-india-foundation1797492714) |
+| **#10** | **Hope Behind Tails Foundation** | Artificial Intelligence (AI) | Other technical | 85% | **82** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-hope-behind-tails-foundation1797492401) |
+| **#11** | **Auto Couture Technology Private Limited** | Full Stack Development | Software/Backend | 75% | **79** | 🟢 Eligible | Delhi | Internshala | [Apply Now →](https://internshala.com/internship/detail/full-stack-development-internship-in-delhi-at-auto-couture-technology-private-limited1797478432) |
+| **#12** | **Telemune Software Solution Private Limited** | Software Development | Other technical | 75% | **78** | 🟢 Eligible | Mohali | Internshala | [Apply Now →](https://internshala.com/internship/detail/software-development-internship-in-mohali-at-telemune-software-solution-private-limited1797488326) |
+| **#13** | **NayePankh Foundation** | Software Development | Other technical | 75% | **78** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-software-development-internship-at-nayepankh-foundation1797491611) |
+
+### #6 Data Science @ NayePankh Foundation
+- **Company:** NayePankh Foundation
+- **Role Category:** AI/ML
+- **Match Score:** 85%
+- **Application Priority:** 87
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Data Science & Applied ML Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-part-time-data-science-internship-at-nayepankh-foundation1797497672](https://internshala.com/internship/detail/work-from-home-part-time-data-science-internship-at-nayepankh-foundation1797497672)
+- **Log Command:** `npm run track -- add "NayePankh Foundation" "Data Science" "2026-12-17" "Applied" "Top-20 Queue #6" "https://internshala.com/internship/detail/work-from-home-part-time-data-science-internship-at-nayepankh-foundation1797497672"`
+
+### #7 Data Science @ Hope Behind Tails Foundation
+- **Company:** Hope Behind Tails Foundation
+- **Role Category:** AI/ML
+- **Match Score:** 85%
+- **Application Priority:** 87
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Data Science & Applied ML Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-data-science-internship-at-hope-behind-tails-foundation1797492377](https://internshala.com/internship/detail/work-from-home-data-science-internship-at-hope-behind-tails-foundation1797492377)
+- **Log Command:** `npm run track -- add "Hope Behind Tails Foundation" "Data Science" "2026-12-17" "Applied" "Top-20 Queue #7" "https://internshala.com/internship/detail/work-from-home-data-science-internship-at-hope-behind-tails-foundation1797492377"`
+
+### #8 Artificial Intelligence (AI) @ InAmigos Foundation
+- **Company:** InAmigos Foundation
+- **Role Category:** Other technical
+- **Match Score:** 85%
+- **Application Priority:** 82
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** General Technical / CS Opportunity
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-inamigos-foundation1797500671](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-inamigos-foundation1797500671)
+- **Log Command:** `npm run track -- add "InAmigos Foundation" "Artificial Intelligence (AI)" "2026-12-17" "Applied" "Top-20 Queue #8" "https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-inamigos-foundation1797500671"`
+
+### #9 Artificial Intelligence (AI) @ Pledge India Foundation
+- **Company:** Pledge India Foundation
+- **Role Category:** Other technical
+- **Match Score:** 85%
+- **Application Priority:** 82
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** General Technical / CS Opportunity
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-pledge-india-foundation1797492714](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-pledge-india-foundation1797492714)
+- **Log Command:** `npm run track -- add "Pledge India Foundation" "Artificial Intelligence (AI)" "2026-12-17" "Applied" "Top-20 Queue #9" "https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-pledge-india-foundation1797492714"`
+
+### #10 Artificial Intelligence (AI) @ Hope Behind Tails Foundation
+- **Company:** Hope Behind Tails Foundation
+- **Role Category:** Other technical
+- **Match Score:** 85%
+- **Application Priority:** 82
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** General Technical / CS Opportunity
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-hope-behind-tails-foundation1797492401](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-hope-behind-tails-foundation1797492401)
+- **Log Command:** `npm run track -- add "Hope Behind Tails Foundation" "Artificial Intelligence (AI)" "2026-12-17" "Applied" "Top-20 Queue #10" "https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-hope-behind-tails-foundation1797492401"`
+
+### #11 Full Stack Development @ Auto Couture Technology Private Limited
+- **Company:** Auto Couture Technology Private Limited
+- **Role Category:** Software/Backend
+- **Match Score:** 75%
+- **Application Priority:** 79
+- **Eligibility:** 🟢 Eligible
+- **Location:** Delhi
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Full-Stack & Web Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/full-stack-development-internship-in-delhi-at-auto-couture-technology-private-limited1797478432](https://internshala.com/internship/detail/full-stack-development-internship-in-delhi-at-auto-couture-technology-private-limited1797478432)
+- **Log Command:** `npm run track -- add "Auto Couture Technology Private Limited" "Full Stack Development" "2026-12-17" "Applied" "Top-20 Queue #11" "https://internshala.com/internship/detail/full-stack-development-internship-in-delhi-at-auto-couture-technology-private-limited1797478432"`
+
+### #12 Software Development @ Telemune Software Solution Private Limited
+- **Company:** Telemune Software Solution Private Limited
+- **Role Category:** Other technical
+- **Match Score:** 75%
+- **Application Priority:** 78
+- **Eligibility:** 🟢 Eligible
+- **Location:** Mohali
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** General Technical / CS Opportunity
+- **Apply:** [https://internshala.com/internship/detail/software-development-internship-in-mohali-at-telemune-software-solution-private-limited1797488326](https://internshala.com/internship/detail/software-development-internship-in-mohali-at-telemune-software-solution-private-limited1797488326)
+- **Log Command:** `npm run track -- add "Telemune Software Solution Private Limited" "Software Development" "2026-12-17" "Applied" "Top-20 Queue #12" "https://internshala.com/internship/detail/software-development-internship-in-mohali-at-telemune-software-solution-private-limited1797488326"`
+
+### #13 Software Development @ NayePankh Foundation
+- **Company:** NayePankh Foundation
+- **Role Category:** Other technical
+- **Match Score:** 75%
+- **Application Priority:** 78
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** General Technical / CS Opportunity
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-software-development-internship-at-nayepankh-foundation1797491611](https://internshala.com/internship/detail/work-from-home-software-development-internship-at-nayepankh-foundation1797491611)
+- **Log Command:** `npm run track -- add "NayePankh Foundation" "Software Development" "2026-12-17" "Applied" "Top-20 Queue #13" "https://internshala.com/internship/detail/work-from-home-software-development-internship-at-nayepankh-foundation1797491611"`
+
+## 🟡 BACKUP — OPPORTUNITIES TO CONSIDER
+*Worthwhile opportunities for pipeline depth (Ranks 16–20)*
+
+*No opportunities currently queued in this tier.*
+
+---
+### 💡 How to Track These Applications:
+```bash
+npm run track -- add "Protoheim Pvt Ltd" "Machine Learning and AI Intern" "2026-12-17" "Applied" "Top-20 Queue #1" "https://in.linkedin.com/jobs/view/machine-learning-and-ai-intern-at-protoheim-pvt-ltd-4502305138"
+```
