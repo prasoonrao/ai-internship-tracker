@@ -1,34 +1,188 @@
-# 🏆 Today's Top 20 Internship Recommendations (2026-12-30)
+# 🎯 Today's Top 20 Application Queue (2026-12-31)
 
-Curated for **B.Tech CSE 2028 (NMAMIT)** targeting **AI/ML & SWE Internships**.
-Ranked by **AI/ML role alignment + tier-1 employer signal + international eligibility + geographic fit**.
-
-> ⚠️ **Screening Disclaimer:** International work authorization and visa eligibility classifications are automated heuristic indicators for discovery and triage purposes only, not legal or immigration advice.
+> **Candidate:** NMAMIT B.Tech CSE (Batch of 2028) | **Target:** AI/ML, Software, Data & Cloud Internships
+> **Today's recommended minimum:** Apply to the **5 Priority jobs** (Ranks 1–5) below. The remaining 15 are optional next/backup opportunities.
+> *Screening Disclaimer: International work authorization and visa eligibility classifications are automated heuristic indicators for discovery and triage purposes only, not legal or immigration advice.*
 
 [← Back to README](README.md) | [Application Tracker](APPLICATIONS.md)
 
-| # | Company | Role | Location | Focus | Eligibility | Apply | Log Application |
-|---|---|---|---|---|---|---|---|
-| 1 | **NVIDIA** | Software Engineer Intern, AI Inference Systems | Remote, Canada 🌐 Remote | 💻 SWE | 🟢 Likely | [Apply →](https://go.vansh.nyc/1PF) | `npm run track -- add "NVIDIA" "Software Engineer Intern, AI Inference Systems"` |
-| 2 | **Jane Street** | Machine Learning Researcher Intern | New York, NY 🌍 Global | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://go.vansh.nyc/40) | `npm run track -- add "Jane Street" "Machine Learning Researcher Intern"` |
-| 3 | **Microsoft** | Software Engineer Intern, AI/ML & LLM | Redmond, WA 🌍 Global | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://go.vansh.nyc/5K) | `npm run track -- add "Microsoft" "Software Engineer Intern, AI/ML & LLM"` |
-| 4 | **Creasophere Tech Private Limited (Sigma Value)** | Trainee Full Stack Developer | Pune 🇮🇳 India | 💻 SWE | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/trainee-full-stack-developer-internship-in-pune-at-creasophere-tech-private-limited-sigma-value1798636208) | `npm run track -- add "Creasophere Tech Private Limited (Sigma Value)" "Trainee Full Stack Developer"` |
-| 5 | **Maxgen Technologies Private Limited** | Machine Learning | Pune 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/machine-learning-internship-in-pune-at-maxgen-technologies-private-limited1797917014) | `npm run track -- add "Maxgen Technologies Private Limited" "Machine Learning"` |
-| 6 | **Trading Fox Private Limited** | Prompt Engineering | Jaipur 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/prompt-engineering-internship-in-jaipur-at-trading-fox-private-limited1796623100) | `npm run track -- add "Trading Fox Private Limited" "Prompt Engineering"` |
-| 7 | **NEON UNIVERSE PRIVATE LIMITED** | Artificial Intelligence (AI) | Jaipur 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-jaipur-at-neon-universe-private-limited1797233856) | `npm run track -- add "NEON UNIVERSE PRIVATE LIMITED" "Artificial Intelligence (AI)"` |
-| 8 | **UGX Systems Private Limited** | Artificial Intelligence (AI) | Gurgaon 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-gurgaon-at-ugx-systems-private-limited1798635942) | `npm run track -- add "UGX Systems Private Limited" "Artificial Intelligence (AI)"` |
-| 9 | **Woodpetra** | Artificial Intelligence (AI) | Mumbai, Virar, Naigaon, Vasai, Mira Road 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-multiple-locations-at-woodpetra1798614160) | `npm run track -- add "Woodpetra" "Artificial Intelligence (AI)"` |
-| 10 | **Zuget LLP** | Artificial Intelligence (AI) | Hyderabad 🇮🇳 India | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-hyderabad-at-zuget-llp1798459519) | `npm run track -- add "Zuget LLP" "Artificial Intelligence (AI)"` |
-| 11 | **Race With Care Edusol Private Limited** | Sales Internship | Mumbai (Work from home) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/sales-internship-race-with-care-edusol-private-limited-1902090) | `npm run track -- add "Race With Care Edusol Private Limited" "Sales Internship"` |
-| 12 | **RootedAI** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-rootedai-1877970) | `npm run track -- add "RootedAI" "Machine Learning Internship"` |
-| 13 | **InlighnX Global Tech** | Machine Learning  Intern ( Fresher) | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-inlighnx-global-pvt-ltd-1885003) | `npm run track -- add "InlighnX Global Tech" "Machine Learning  Intern ( Fresher)"` |
-| 14 | **CampusMesh** | AI & Machine Learning Engineer Internship | Manipal (Work from home) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/ai-machine-learning-engineer-internship-campusmesh-1889792) | `npm run track -- add "CampusMesh" "AI & Machine Learning Engineer Internship"` |
-| 15 | **Bharat Academix** | Data Science and Machine Learning Internship | Bangalore, Chennai, Delhi, Hyderabad (Work from home) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307) | `npm run track -- add "Bharat Academix" "Data Science and Machine Learning Internship"` |
-| 16 | **Sclaria** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-sclaria-1862387) | `npm run track -- add "Sclaria" "Machine Learning Internship"` |
-| 17 | **Vortizo AI** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856) | `npm run track -- add "Vortizo AI" "Machine Learning Internship"` |
-| 18 | **Kukbit SL** | Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-internship-kukbit-sl-1866131) | `npm run track -- add "Kukbit SL" "Machine Learning Internship"` |
-| 19 | **WoRisGo** | AI and Machine Learning Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/ai-and-machine-learning-intern-worisgo-1794927) | `npm run track -- add "WoRisGo" "AI and Machine Learning Internship"` |
-| 20 | **Fortune Analytics** | Machine Learning Engineer Internship | Remote / Work From Home (India) 🌐 Remote | 🧠 AI/ML | 🟢 Eligible | [Apply →](https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932) | `npm run track -- add "Fortune Analytics" "Machine Learning Engineer Internship"` |
+## 📊 Queue Summary
+
+| Priority Tier | Rank Range | Count | Action Recommendation |
+|---|---|---|---|
+| 🔥 **PRIORITY** | #1 – #5 | 5 / 5 | **Apply First (Today's Minimum Target)** |
+| 🟢 **NEXT** | #6 – #15 | 5 / 10 | Apply After Priority |
+| 🟡 **BACKUP** | #16 – #20 | 0 / 5 | Additional Opportunities |
+| **Total Queued** | #1 – #10 | **10** | |
+
+### 📈 Role Category Distribution
+- **AI/ML:** 6
+- **Software/Backend:** 2
+- **Data/Data Analytics:** 0
+- **Cloud/DevOps/Automation:** 0
+- **Other technical:** 2
 
 ---
-*Rankings auto-update twice daily with every scheduled pipeline run.*
+
+## 🔥 PRIORITY — APPLY FIRST
+*Today's recommended minimum target (Ranks 1–5)*
+
+| # | Company | Role | Category | Match | Priority | Eligibility | Location | Source | Apply |
+|---|---|---|---|---|---|---|---|---|---|
+| **#1** | **The Tann Mann Gaadi** | AI Engineer Internship | AI/ML | 92% | **91** | 🟢 Eligible | Remote / Work From Home (India) | [UNSTOP] | [Apply Now →](https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267) |
+| **#2** | **Emoolar Technology Private Limited** | Machine Learning | AI/ML | 90% | **90** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-emoolar-technology-private-limited1798701179) |
+| **#3** | **EvoNexis** | Machine Learning | AI/ML | 90% | **90** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evonexis1798692970) |
+| **#4** | **The Tann Mann Gaadi** | Computer Vision Internship | AI/ML | 85% | **88** | 🟢 Eligible | Remote / Work From Home (India) | [UNSTOP] | [Apply Now →](https://unstop.com/internships/computer-vision-internship-the-tann-mann-gaadi-1906261) |
+| **#5** | **Maxgen Technologies Private Limited** | Data Science | AI/ML | 85% | **87** | 🟢 Eligible | Kolhapur, Pune, Solapur | Internshala | [Apply Now →](https://internshala.com/internship/detail/data-science-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798689417) |
+
+### #1 AI Engineer Internship @ The Tann Mann Gaadi
+- **Company:** The Tann Mann Gaadi
+- **Role Category:** AI/ML
+- **Match Score:** 92%
+- **Application Priority:** 91
+- **Eligibility:** 🟢 Eligible
+- **Location:** Remote / Work From Home (India)
+- **Source:** [UNSTOP]
+- **Posted:** 31/12/2026
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267](https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267)
+- **Log Command:** `npm run track -- add "The Tann Mann Gaadi" "AI Engineer Internship" "2026-12-31" "Applied" "Top-20 Queue #1" "https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267"`
+
+### #2 Machine Learning @ Emoolar Technology Private Limited
+- **Company:** Emoolar Technology Private Limited
+- **Role Category:** AI/ML
+- **Match Score:** 90%
+- **Application Priority:** 90
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-emoolar-technology-private-limited1798701179](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-emoolar-technology-private-limited1798701179)
+- **Log Command:** `npm run track -- add "Emoolar Technology Private Limited" "Machine Learning" "2026-12-31" "Applied" "Top-20 Queue #2" "https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-emoolar-technology-private-limited1798701179"`
+
+### #3 Machine Learning @ EvoNexis
+- **Company:** EvoNexis
+- **Role Category:** AI/ML
+- **Match Score:** 90%
+- **Application Priority:** 90
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evonexis1798692970](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evonexis1798692970)
+- **Log Command:** `npm run track -- add "EvoNexis" "Machine Learning" "2026-12-31" "Applied" "Top-20 Queue #3" "https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-evonexis1798692970"`
+
+### #4 Computer Vision Internship @ The Tann Mann Gaadi
+- **Company:** The Tann Mann Gaadi
+- **Role Category:** AI/ML
+- **Match Score:** 85%
+- **Application Priority:** 88
+- **Eligibility:** 🟢 Eligible
+- **Location:** Remote / Work From Home (India)
+- **Source:** [UNSTOP]
+- **Posted:** 31/12/2026
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://unstop.com/internships/computer-vision-internship-the-tann-mann-gaadi-1906261](https://unstop.com/internships/computer-vision-internship-the-tann-mann-gaadi-1906261)
+- **Log Command:** `npm run track -- add "The Tann Mann Gaadi" "Computer Vision Internship" "2026-12-31" "Applied" "Top-20 Queue #4" "https://unstop.com/internships/computer-vision-internship-the-tann-mann-gaadi-1906261"`
+
+### #5 Data Science @ Maxgen Technologies Private Limited
+- **Company:** Maxgen Technologies Private Limited
+- **Role Category:** AI/ML
+- **Match Score:** 85%
+- **Application Priority:** 87
+- **Eligibility:** 🟢 Eligible
+- **Location:** Kolhapur, Pune, Solapur
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Data Science & Applied ML Target
+- **Apply:** [https://internshala.com/internship/detail/data-science-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798689417](https://internshala.com/internship/detail/data-science-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798689417)
+- **Log Command:** `npm run track -- add "Maxgen Technologies Private Limited" "Data Science" "2026-12-31" "Applied" "Top-20 Queue #5" "https://internshala.com/internship/detail/data-science-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798689417"`
+
+## 🟢 NEXT — APPLY AFTER PRIORITY
+*High-quality opportunities to apply to after priority roles (Ranks 6–15)*
+
+| # | Company | Role | Category | Match | Priority | Eligibility | Location | Source | Apply |
+|---|---|---|---|---|---|---|---|---|---|
+| **#6** | **Handwork Labs** | Computer Vision | AI/ML | 75% | **84** | 🟢 Eligible | Delhi Hybrid | Internshala | [Apply Now →](https://internshala.com/internship/detail/computer-vision-internship-in-delhi-at-handwork-labs1798699330) |
+| **#7** | **Prahari Technologies** | Software Development | Other technical | 75% | **78** | 🟢 Eligible | Vadodara | Internshala | [Apply Now →](https://internshala.com/internship/detail/software-development-internship-in-vadodara-at-prahari-technologies1798714238) |
+| **#8** | **Emoolar Technology Private Limited** | Software Development Engineering (Web) | Other technical | 75% | **78** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-software-development-engineering-web-internship-at-emoolar-technology-private-limited1798697512) |
+| **#9** | **Signoryle Solutions Private Limited** | Software Developer | Software/Backend | 75% | **78** | 🟢 Eligible | Bangalore Hybrid | Internshala | [Apply Now →](https://internshala.com/job/detail/software-developer-job-in-bangalore-at-signoryle-solutions-private-limited1798686957) |
+| **#10** | **Emoolar Technology Private Limited** | Full Stack Development | Software/Backend | 70% | **77** | 🟢 Eligible | Work from home | Internshala | [Apply Now →](https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-emoolar-technology-private-limited1798697622) |
+
+### #6 Computer Vision @ Handwork Labs
+- **Company:** Handwork Labs
+- **Role Category:** AI/ML
+- **Match Score:** 75%
+- **Application Priority:** 84
+- **Eligibility:** 🟢 Eligible
+- **Location:** Delhi Hybrid
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Primary AI/ML Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/computer-vision-internship-in-delhi-at-handwork-labs1798699330](https://internshala.com/internship/detail/computer-vision-internship-in-delhi-at-handwork-labs1798699330)
+- **Log Command:** `npm run track -- add "Handwork Labs" "Computer Vision" "2026-12-31" "Applied" "Top-20 Queue #6" "https://internshala.com/internship/detail/computer-vision-internship-in-delhi-at-handwork-labs1798699330"`
+
+### #7 Software Development @ Prahari Technologies
+- **Company:** Prahari Technologies
+- **Role Category:** Other technical
+- **Match Score:** 75%
+- **Application Priority:** 78
+- **Eligibility:** 🟢 Eligible
+- **Location:** Vadodara
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** General Technical / CS Opportunity
+- **Apply:** [https://internshala.com/internship/detail/software-development-internship-in-vadodara-at-prahari-technologies1798714238](https://internshala.com/internship/detail/software-development-internship-in-vadodara-at-prahari-technologies1798714238)
+- **Log Command:** `npm run track -- add "Prahari Technologies" "Software Development" "2026-12-31" "Applied" "Top-20 Queue #7" "https://internshala.com/internship/detail/software-development-internship-in-vadodara-at-prahari-technologies1798714238"`
+
+### #8 Software Development Engineering (Web) @ Emoolar Technology Private Limited
+- **Company:** Emoolar Technology Private Limited
+- **Role Category:** Other technical
+- **Match Score:** 75%
+- **Application Priority:** 78
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** General Technical / CS Opportunity
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-software-development-engineering-web-internship-at-emoolar-technology-private-limited1798697512](https://internshala.com/internship/detail/work-from-home-software-development-engineering-web-internship-at-emoolar-technology-private-limited1798697512)
+- **Log Command:** `npm run track -- add "Emoolar Technology Private Limited" "Software Development Engineering (Web)" "2026-12-31" "Applied" "Top-20 Queue #8" "https://internshala.com/internship/detail/work-from-home-software-development-engineering-web-internship-at-emoolar-technology-private-limited1798697512"`
+
+### #9 Software Developer @ Signoryle Solutions Private Limited
+- **Company:** Signoryle Solutions Private Limited
+- **Role Category:** Software/Backend
+- **Match Score:** 75%
+- **Application Priority:** 78
+- **Eligibility:** 🟢 Eligible
+- **Location:** Bangalore Hybrid
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Software Engineering Core Target
+- **Apply:** [https://internshala.com/job/detail/software-developer-job-in-bangalore-at-signoryle-solutions-private-limited1798686957](https://internshala.com/job/detail/software-developer-job-in-bangalore-at-signoryle-solutions-private-limited1798686957)
+- **Log Command:** `npm run track -- add "Signoryle Solutions Private Limited" "Software Developer" "2026-12-31" "Applied" "Top-20 Queue #9" "https://internshala.com/job/detail/software-developer-job-in-bangalore-at-signoryle-solutions-private-limited1798686957"`
+
+### #10 Full Stack Development @ Emoolar Technology Private Limited
+- **Company:** Emoolar Technology Private Limited
+- **Role Category:** Software/Backend
+- **Match Score:** 70%
+- **Application Priority:** 77
+- **Eligibility:** 🟢 Eligible
+- **Location:** Work from home
+- **Source:** Internshala
+- **Posted:** Recently posted / Active
+- **Why this is recommended:** Full-Stack & Web Engineering Target
+- **Apply:** [https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-emoolar-technology-private-limited1798697622](https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-emoolar-technology-private-limited1798697622)
+- **Log Command:** `npm run track -- add "Emoolar Technology Private Limited" "Full Stack Development" "2026-12-31" "Applied" "Top-20 Queue #10" "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-emoolar-technology-private-limited1798697622"`
+
+## 🟡 BACKUP — OPPORTUNITIES TO CONSIDER
+*Worthwhile opportunities for pipeline depth (Ranks 16–20)*
+
+*No opportunities currently queued in this tier.*
+
+---
+### 💡 How to Track These Applications:
+```bash
+npm run track -- add "The Tann Mann Gaadi" "AI Engineer Internship" "2026-12-31" "Applied" "Top-20 Queue #1" "https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267"
+```
